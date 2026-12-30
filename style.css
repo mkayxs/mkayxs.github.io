@@ -397,3 +397,5 @@ html:not(.moves) .hint { display: none; }
   .coding:is([data-at="2"], [data-at="3"], [data-at="4"]) .window { right: 0; width: var(--w); border-radius: 0; border-width: 2px; }
   .window img { object-position: 50% 28%; }
 }
+
+
