@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Rep</title>
+<meta name="description" content="A gym log that works out your next weight, shows which plates to load and charts every lift. Works offline.">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rep">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/familjen-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="main"><div id="view"></div></main>
+<nav id="nav" aria-label="Main"></nav>
+<dialog id="lift" aria-label="Workout" tabindex="-1"><div id="floor"></div></dialog>
+<dialog id="sheet" aria-labelledby="sheetTitle" tabindex="-1"><div></div></dialog>
+<div id="cheer" class="cheer" role="status" hidden></div>
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="tap" class="tap" aria-hidden="true" hidden></div>
+<noscript><p style="padding:20px">Rep needs JavaScript to run.</p></noscript>
+<script src="engine.js"></script>
+<script src="library.js"></script>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
